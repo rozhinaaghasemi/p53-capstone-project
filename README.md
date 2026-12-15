@@ -4,7 +4,7 @@ In this project, we investigated whether there is an association between TP53 mu
 
 Gene: FOXM1
 
-Cancer type:Colon adenocarcinoma(COAD)
+Cancer type:Colon adenocarcinoma (COAD)
 
 This project can be run by opening the notebooks in Google Colab, entering your Student id in the setup cell and executing cells in order.
 For Notebook 3, only run the setup cells and option C for the comparison across different cancer types.
