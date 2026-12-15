@@ -1,7 +1,9 @@
 # p53-capstone-project
 
 In this project, we investigated whether there is an association between TP53 mutation status and FOXM1 expression in colon adenocarcinoma (COAD).
+
 Gene: FOXM1
+
 Cancer type:Colon adenocarcinoma(COAD)
 
 This project can be run by opening the notebooks in Google Colab, entering your Student id in the setup cell and executing cells in order.
